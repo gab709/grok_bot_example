@@ -21,7 +21,7 @@ colosseo,festivo,09:00,53,stima dimostrativa
 colosseo,festivo,10:00,83,stima dimostrativa
 colosseo,festivo,11:00,97,stima dimostrativa
 colosseo,festivo,12:00,97,stima dimostrativa
-colosseo,festivo,13:00,87,stima dimostrativa
+colosseo,festivo,13:00,88,stima dimostrativa
 colosseo,festivo,14:00,83,stima dimostrativa
 colosseo,festivo,15:00,83,stima dimostrativa
 colosseo,festivo,16:00,73,stima dimostrativa
@@ -38,7 +38,7 @@ foro_romano_palatino,feriale,10:00,59,stima dimostrativa
 foro_romano_palatino,feriale,11:00,74,stima dimostrativa
 foro_romano_palatino,feriale,12:00,70,stima dimostrativa
 foro_romano_palatino,feriale,13:00,59,stima dimostrativa
-foro_romano_palatino,feriale,14:00,56,stima dimostrativa
+foro_romano_palatino,feriale,14:00,55,stima dimostrativa
 foro_romano_palatino,feriale,15:00,59,stima dimostrativa
 foro_romano_palatino,feriale,16:00,52,stima dimostrativa
 foro_romano_palatino,feriale,17:00,0,stima dimostrativa
@@ -179,7 +179,7 @@ basilica_san_pietro,festivo,07:00,19,stima dimostrativa
 basilica_san_pietro,festivo,08:00,38,stima dimostrativa
 basilica_san_pietro,festivo,09:00,67,stima dimostrativa
 basilica_san_pietro,festivo,10:00,91,stima dimostrativa
-basilica_san_pietro,festivo,11:00,96,stima dimostrativa
+basilica_san_pietro,festivo,11:00,95,stima dimostrativa
 basilica_san_pietro,festivo,12:00,86,stima dimostrativa
 basilica_san_pietro,festivo,13:00,67,stima dimostrativa
 basilica_san_pietro,festivo,14:00,67,stima dimostrativa
@@ -257,7 +257,7 @@ piazza_di_spagna,festivo,21:00,72,stima dimostrativa
 piazza_di_spagna,festivo,22:00,56,stima dimostrativa
 galleria_borghese,feriale,07:00,0,stima dimostrativa
 galleria_borghese,feriale,08:00,0,stima dimostrativa
-galleria_borghese,feriale,09:00,30,stima dimostrativa
+galleria_borghese,feriale,09:00,29,stima dimostrativa
 galleria_borghese,feriale,10:00,46,stima dimostrativa
 galleria_borghese,feriale,11:00,54,stima dimostrativa
 galleria_borghese,feriale,12:00,51,stima dimostrativa
@@ -281,7 +281,7 @@ galleria_borghese,festivo,13:00,53,stima dimostrativa
 galleria_borghese,festivo,14:00,53,stima dimostrativa
 galleria_borghese,festivo,15:00,50,stima dimostrativa
 galleria_borghese,festivo,16:00,41,stima dimostrativa
-galleria_borghese,festivo,17:00,30,stima dimostrativa
+galleria_borghese,festivo,17:00,29,stima dimostrativa
 galleria_borghese,festivo,18:00,18,stima dimostrativa
 galleria_borghese,festivo,19:00,0,stima dimostrativa
 galleria_borghese,festivo,20:00,0,stima dimostrativa
@@ -348,9 +348,9 @@ trastevere,festivo,16:00,37,stima dimostrativa
 trastevere,festivo,17:00,40,stima dimostrativa
 trastevere,festivo,18:00,51,stima dimostrativa
 trastevere,festivo,19:00,62,stima dimostrativa
-trastevere,festivo,20:00,73,stima dimostrativa
-trastevere,festivo,21:00,73,stima dimostrativa
-trastevere,festivo,22:00,73,stima dimostrativa
+trastevere,festivo,20:00,74,stima dimostrativa
+trastevere,festivo,21:00,74,stima dimostrativa
+trastevere,festivo,22:00,74,stima dimostrativa
 campo_de_fiori,feriale,07:00,3,stima dimostrativa
 campo_de_fiori,feriale,08:00,5,stima dimostrativa
 campo_de_fiori,feriale,09:00,11,stima dimostrativa
@@ -378,9 +378,9 @@ campo_de_fiori,festivo,14:00,44,stima dimostrativa
 campo_de_fiori,festivo,15:00,44,stima dimostrativa
 campo_de_fiori,festivo,16:00,47,stima dimostrativa
 campo_de_fiori,festivo,17:00,53,stima dimostrativa
-campo_de_fiori,festivo,18:00,58,stima dimostrativa
-campo_de_fiori,festivo,19:00,58,stima dimostrativa
-campo_de_fiori,festivo,20:00,58,stima dimostrativa
+campo_de_fiori,festivo,18:00,59,stima dimostrativa
+campo_de_fiori,festivo,19:00,59,stima dimostrativa
+campo_de_fiori,festivo,20:00,59,stima dimostrativa
 campo_de_fiori,festivo,21:00,53,stima dimostrativa
 campo_de_fiori,festivo,22:00,41,stima dimostrativa
 bocca_della_verita,feriale,07:00,0,stima dimostrativa
@@ -391,7 +391,7 @@ bocca_della_verita,feriale,11:00,48,stima dimostrativa
 bocca_della_verita,feriale,12:00,41,stima dimostrativa
 bocca_della_verita,feriale,13:00,29,stima dimostrativa
 bocca_della_verita,feriale,14:00,31,stima dimostrativa
-bocca_della_verita,feriale,15:00,34,stima dimostrativa
+bocca_della_verita,feriale,15:00,33,stima dimostrativa
 bocca_della_verita,feriale,16:00,31,stima dimostrativa
 bocca_della_verita,feriale,17:00,26,stima dimostrativa
 bocca_della_verita,feriale,18:00,0,stima dimostrativa
@@ -403,13 +403,13 @@ bocca_della_verita,festivo,07:00,0,stima dimostrativa
 bocca_della_verita,festivo,08:00,0,stima dimostrativa
 bocca_della_verita,festivo,09:00,37,stima dimostrativa
 bocca_della_verita,festivo,10:00,50,stima dimostrativa
-bocca_della_verita,festivo,11:00,53,stima dimostrativa
-bocca_della_verita,festivo,12:00,48,stima dimostrativa
+bocca_della_verita,festivo,11:00,52,stima dimostrativa
+bocca_della_verita,festivo,12:00,47,stima dimostrativa
 bocca_della_verita,festivo,13:00,37,stima dimostrativa
 bocca_della_verita,festivo,14:00,37,stima dimostrativa
-bocca_della_verita,festivo,15:00,40,stima dimostrativa
+bocca_della_verita,festivo,15:00,39,stima dimostrativa
 bocca_della_verita,festivo,16:00,37,stima dimostrativa
-bocca_della_verita,festivo,17:00,32,stima dimostrativa
+bocca_della_verita,festivo,17:00,31,stima dimostrativa
 bocca_della_verita,festivo,18:00,0,stima dimostrativa
 bocca_della_verita,festivo,19:00,0,stima dimostrativa
 bocca_della_verita,festivo,20:00,0,stima dimostrativa
@@ -452,7 +452,7 @@ musei_capitolini,feriale,08:00,0,stima dimostrativa
 musei_capitolini,feriale,09:00,26,stima dimostrativa
 musei_capitolini,feriale,10:00,41,stima dimostrativa
 musei_capitolini,feriale,11:00,48,stima dimostrativa
-musei_capitolini,feriale,12:00,46,stima dimostrativa
+musei_capitolini,feriale,12:00,45,stima dimostrativa
 musei_capitolini,feriale,13:00,38,stima dimostrativa
 musei_capitolini,feriale,14:00,41,stima dimostrativa
 musei_capitolini,feriale,15:00,38,stima dimostrativa
