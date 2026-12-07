@@ -9,7 +9,7 @@
     "crowd_disclaimer": "I livelli di affollamento orari sono STIME DIMOSTRATIVE, non misure reali. Vedi data/README.md.",
     "crowd_corrections_note": "crowd_weekday/weekend = curva base x crowd_corrections.wikipedia_trend (interesse online, non presenze). Se crowd_corrections.flickr_blend e' true la forma oraria e' 70% foto Flickr + 30% curva di categoria. Le curve senza correzione sono in crowd_weekday_base/crowd_weekend_base.",
     "opening_hours_season": "Orari della stagione 'inverno' valida al 2026-12-07 (cambio automatico per data, vedi aggiorna_dati.py). Dettagli in opening_hours_note.",
-    "generated_at": "2026-12-07T00:13:53+01:00",
+    "generated_at": "2026-12-07T08:43:39+01:00",
     "opening_hours_format": "per giorno (lun..dom): [apertura, chiusura] in HH:MM, null = chiuso; 00:00-24:00 = spazio pubblico sempre accessibile"
   },
   "places": [
@@ -81,11 +81,11 @@
         44,
         70,
         88,
-        84,
+        83,
         70,
         66,
         70,
-        62,
+        61,
         0,
         0,
         0,
@@ -103,7 +103,7 @@
         87,
         82,
         82,
-        73,
+        72,
         0,
         0,
         0,
@@ -148,7 +148,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.882,
+        "wikipedia_trend": 0.88,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -258,7 +258,7 @@
         73,
         69,
         69,
-        60,
+        61,
         0,
         0,
         0,
@@ -303,7 +303,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.862,
+        "wikipedia_trend": 0.863,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -694,7 +694,7 @@
       ],
       "crowd_weekday": [
         0,
-        24,
+        23,
         43,
         67,
         78,
@@ -765,7 +765,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.867,
+        "wikipedia_trend": 0.866,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -1319,7 +1319,7 @@
         42,
         45,
         42,
-        34,
+        35,
         24,
         13,
         0,
@@ -1382,7 +1382,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.874,
+        "wikipedia_trend": 0.875,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -1628,10 +1628,10 @@
         23,
         23,
         27,
-        37,
+        36,
         50,
         63,
-        67,
+        66,
         60
       ],
       "crowd_weekend": [
@@ -1641,10 +1641,10 @@
         18,
         29,
         40,
-        48,
+        47,
         40,
-        37,
-        37,
+        36,
+        36,
         40,
         51,
         62,
@@ -1689,7 +1689,7 @@
         82
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.889,
+        "wikipedia_trend": 0.884,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -1774,38 +1774,38 @@
       "crowd_weekday": [
         3,
         5,
-        11,
+        10,
         21,
-        32,
+        31,
         37,
         37,
         34,
         34,
         37,
         42,
-        48,
-        53,
+        47,
+        52,
         50,
         42,
-        32
+        31
       ],
       "crowd_weekend": [
         3,
         6,
         12,
         26,
-        38,
+        37,
         46,
         46,
-        44,
-        44,
+        43,
+        43,
         46,
         52,
         58,
         58,
         58,
         52,
-        41
+        40
       ],
       "crowd_weekday_base": [
         3,
@@ -1844,7 +1844,7 @@
         46
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.88,
+        "wikipedia_trend": 0.872,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -1999,7 +1999,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.865,
+        "wikipedia_trend": 0.866,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
@@ -2236,14 +2236,14 @@
       "crowd_weekday": [
         0,
         0,
-        26,
+        27,
         41,
-        48,
+        49,
         46,
-        38,
+        39,
         41,
-        38,
-        31,
+        39,
+        32,
         22,
         12,
         5,
@@ -2262,7 +2262,7 @@
         48,
         45,
         37,
-        26,
+        27,
         16,
         5,
         0,
@@ -2306,7 +2306,7 @@
         0
       ],
       "crowd_corrections": {
-        "wikipedia_trend": 0.874,
+        "wikipedia_trend": 0.884,
         "wikipedia_trend_note": "fattore 0.85-1.25 dall'interesse online (pagine Wikipedia it+en), moltiplica la curva base; 1.0 = dato assente",
         "flickr_blend": false,
         "flickr_photos_07_22": null,
