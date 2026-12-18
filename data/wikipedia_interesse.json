@@ -2,9 +2,9 @@
  "meta": {
   "fonte": "Wikimedia REST API - Pageviews per articolo (utenti umani, tutti gli accessi), it.wikipedia + en.wikipedia",
   "url_api": "https://wikimedia.org/api/rest_v1/#/Pageviews%20data",
-  "esempio_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/it.wikipedia/all-access/user/Colosseo/daily/20251217/20261216",
+  "esempio_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/it.wikipedia/all-access/user/Colosseo/daily/20251218/20261217",
   "licenza": "dati Wikimedia, CC0",
-  "fetched_at": "2026-12-17T22:04:46+01:00",
+  "fetched_at": "2026-12-18T20:38:53+01:00",
   "nota": "Misura l'INTERESSE ONLINE (visite alle pagine Wikipedia), NON le persone presenti sul posto. Usato solo come fattore di tendenza limitato (0.85-1.25) sulla stima di affollamento.",
   "metodo": "indice_N = media ultimi N giorni / media dell'anno; trend_grezzo = 0.7*indice_30 + 0.3*indice_7; fattore_trend = 1 + 0.5*(trend_grezzo - 1), limitato a [0.85, 1.25]. profilo_giorno_settimana = media per giorno / media dell'anno (1 = medio).",
   "errori": []
@@ -12,495 +12,495 @@
  "luoghi": {
   "colosseo": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 3773.7,
-   "media_ultimi_7": 3424.4,
-   "media_ultimi_30": 2994.8,
-   "indice_7_giorni": 0.907,
-   "indice_30_giorni": 0.794,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 3773.1,
+   "media_ultimi_7": 3190.3,
+   "media_ultimi_30": 3004.1,
+   "indice_7_giorni": 0.846,
+   "indice_30_giorni": 0.796,
    "profilo_giorno_settimana": {
     "lun": 1.05,
     "mar": 1.005,
-    "mer": 1.006,
-    "gio": 1.019,
+    "mer": 1.008,
+    "gio": 1.017,
     "ven": 0.98,
     "sab": 0.91,
     "dom": 1.03
    },
-   "trend_grezzo": 0.828,
-   "fattore_trend": 0.914,
+   "trend_grezzo": 0.811,
+   "fattore_trend": 0.905,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Colosseo",
-     "totale_periodo": 216140,
+     "totale_periodo": 216007,
      "url": "https://it.wikipedia.org/wiki/Colosseo"
     },
     "en.wikipedia": {
      "titolo": "Colosseum",
-     "totale_periodo": 1161266,
+     "totale_periodo": 1161190,
      "url": "https://en.wikipedia.org/wiki/Colosseum"
     }
    }
   },
   "foro_romano_palatino": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 681.2,
-   "media_ultimi_7": 449.7,
-   "media_ultimi_30": 476.2,
-   "indice_7_giorni": 0.66,
-   "indice_30_giorni": 0.699,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 680.8,
+   "media_ultimi_7": 448.1,
+   "media_ultimi_30": 475.1,
+   "indice_7_giorni": 0.658,
+   "indice_30_giorni": 0.698,
    "profilo_giorno_settimana": {
     "lun": 1.064,
-    "mar": 1.029,
-    "mer": 0.997,
-    "gio": 0.99,
-    "ven": 0.959,
+    "mar": 1.03,
+    "mer": 1.0,
+    "gio": 0.985,
+    "ven": 0.96,
     "sab": 0.936,
-    "dom": 1.025
+    "dom": 1.026
    },
-   "trend_grezzo": 0.687,
+   "trend_grezzo": 0.686,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Foro_Romano",
-     "totale_periodo": 40670,
+     "totale_periodo": 40599,
      "url": "https://it.wikipedia.org/wiki/Foro_Romano"
     },
     "en.wikipedia": {
      "titolo": "Roman_Forum",
-     "totale_periodo": 207963,
+     "totale_periodo": 207881,
      "url": "https://en.wikipedia.org/wiki/Roman_Forum"
     }
    }
   },
   "pantheon": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 3017.8,
-   "media_ultimi_7": 1920,
-   "media_ultimi_30": 2015.9,
-   "indice_7_giorni": 0.636,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 3016.8,
+   "media_ultimi_7": 1944.7,
+   "media_ultimi_30": 2013.9,
+   "indice_7_giorni": 0.645,
    "indice_30_giorni": 0.668,
    "profilo_giorno_settimana": {
     "lun": 1.001,
-    "mar": 0.977,
-    "mer": 0.945,
-    "gio": 1.096,
+    "mar": 0.978,
+    "mer": 0.948,
+    "gio": 1.088,
     "ven": 0.997,
     "sab": 0.965,
     "dom": 1.021
    },
-   "trend_grezzo": 0.658,
+   "trend_grezzo": 0.661,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Pantheon_(Roma)",
-     "totale_periodo": 204963,
+     "totale_periodo": 204895,
      "url": "https://it.wikipedia.org/wiki/Pantheon_%28Roma%29"
     },
     "en.wikipedia": {
      "titolo": "Pantheon,_Rome",
-     "totale_periodo": 896547,
+     "totale_periodo": 896219,
      "url": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome"
     }
    }
   },
   "fontana_di_trevi": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 1585.6,
-   "media_ultimi_7": 788.6,
-   "media_ultimi_30": 788.4,
-   "indice_7_giorni": 0.497,
-   "indice_30_giorni": 0.497,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 1581.8,
+   "media_ultimi_7": 812,
+   "media_ultimi_30": 789.5,
+   "indice_7_giorni": 0.513,
+   "indice_30_giorni": 0.499,
    "profilo_giorno_settimana": {
-    "lun": 1.003,
-    "mar": 1.053,
-    "mer": 0.908,
-    "gio": 1.06,
-    "ven": 0.958,
-    "sab": 0.982,
-    "dom": 1.037
+    "lun": 1.005,
+    "mar": 1.055,
+    "mer": 0.902,
+    "gio": 1.052,
+    "ven": 0.961,
+    "sab": 0.984,
+    "dom": 1.04
    },
-   "trend_grezzo": 0.497,
+   "trend_grezzo": 0.503,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Fontana_di_Trevi",
-     "totale_periodo": 139049,
+     "totale_periodo": 138262,
      "url": "https://it.wikipedia.org/wiki/Fontana_di_Trevi"
     },
     "en.wikipedia": {
      "titolo": "Trevi_Fountain",
-     "totale_periodo": 439685,
+     "totale_periodo": 439097,
      "url": "https://en.wikipedia.org/wiki/Trevi_Fountain"
     }
    }
   },
   "musei_vaticani": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 367.7,
-   "media_ultimi_7": 254.9,
-   "media_ultimi_30": 265.1,
-   "indice_7_giorni": 0.693,
-   "indice_30_giorni": 0.721,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 367.2,
+   "media_ultimi_7": 251.4,
+   "media_ultimi_30": 263.5,
+   "indice_7_giorni": 0.685,
+   "indice_30_giorni": 0.717,
    "profilo_giorno_settimana": {
-    "lun": 1.059,
-    "mar": 1.027,
-    "mer": 1.002,
-    "gio": 1.008,
-    "ven": 0.969,
-    "sab": 0.958,
-    "dom": 0.978
+    "lun": 1.06,
+    "mar": 1.028,
+    "mer": 1.001,
+    "gio": 1.002,
+    "ven": 0.97,
+    "sab": 0.959,
+    "dom": 0.979
    },
-   "trend_grezzo": 0.713,
-   "fattore_trend": 0.856,
+   "trend_grezzo": 0.708,
+   "fattore_trend": 0.854,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Musei_Vaticani",
-     "totale_periodo": 31423,
+     "totale_periodo": 31403,
      "url": "https://it.wikipedia.org/wiki/Musei_Vaticani"
     },
     "en.wikipedia": {
      "titolo": "Vatican_Museums",
-     "totale_periodo": 102778,
+     "totale_periodo": 102638,
      "url": "https://en.wikipedia.org/wiki/Vatican_Museums"
     }
    }
   },
   "basilica_san_pietro": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 2156.3,
-   "media_ultimi_7": 1429.6,
-   "media_ultimi_30": 1746.7,
-   "indice_7_giorni": 0.663,
-   "indice_30_giorni": 0.81,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 2154.9,
+   "media_ultimi_7": 1431.4,
+   "media_ultimi_30": 1724.7,
+   "indice_7_giorni": 0.664,
+   "indice_30_giorni": 0.8,
    "profilo_giorno_settimana": {
-    "lun": 1.031,
-    "mar": 1.01,
-    "mer": 0.988,
-    "gio": 1.023,
+    "lun": 1.032,
+    "mar": 1.011,
+    "mer": 0.99,
+    "gio": 1.017,
     "ven": 0.963,
-    "sab": 0.969,
-    "dom": 1.016
+    "sab": 0.97,
+    "dom": 1.017
    },
-   "trend_grezzo": 0.766,
-   "fattore_trend": 0.883,
+   "trend_grezzo": 0.76,
+   "fattore_trend": 0.88,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Basilica_di_San_Pietro_in_Vaticano",
-     "totale_periodo": 133245,
+     "totale_periodo": 133076,
      "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Pietro_in_Vaticano"
     },
     "en.wikipedia": {
      "titolo": "St._Peter's_Basilica",
-     "totale_periodo": 653817,
+     "totale_periodo": 653472,
      "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
     }
    }
   },
   "piazza_navona": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 455.1,
-   "media_ultimi_7": 236.7,
-   "media_ultimi_30": 257.7,
-   "indice_7_giorni": 0.52,
-   "indice_30_giorni": 0.566,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 454.7,
+   "media_ultimi_7": 243.9,
+   "media_ultimi_30": 256.9,
+   "indice_7_giorni": 0.536,
+   "indice_30_giorni": 0.565,
    "profilo_giorno_settimana": {
     "lun": 1.012,
-    "mar": 0.94,
-    "mer": 0.896,
-    "gio": 0.919,
-    "ven": 0.995,
-    "sab": 1.117,
-    "dom": 1.123
+    "mar": 0.941,
+    "mer": 0.899,
+    "gio": 0.911,
+    "ven": 0.996,
+    "sab": 1.118,
+    "dom": 1.124
    },
-   "trend_grezzo": 0.552,
+   "trend_grezzo": 0.556,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Piazza_Navona",
-     "totale_periodo": 74348,
+     "totale_periodo": 74242,
      "url": "https://it.wikipedia.org/wiki/Piazza_Navona"
     },
     "en.wikipedia": {
      "titolo": "Piazza_Navona",
-     "totale_periodo": 91757,
+     "totale_periodo": 91728,
      "url": "https://en.wikipedia.org/wiki/Piazza_Navona"
     }
    }
   },
   "piazza_di_spagna": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 163.1,
-   "media_ultimi_7": 114.6,
-   "media_ultimi_30": 141.2,
-   "indice_7_giorni": 0.702,
-   "indice_30_giorni": 0.866,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 162.8,
+   "media_ultimi_7": 111.1,
+   "media_ultimi_30": 140.8,
+   "indice_7_giorni": 0.683,
+   "indice_30_giorni": 0.865,
    "profilo_giorno_settimana": {
-    "lun": 1.019,
-    "mar": 1.008,
-    "mer": 0.916,
-    "gio": 0.951,
-    "ven": 0.982,
-    "sab": 1.043,
-    "dom": 1.083
+    "lun": 1.021,
+    "mar": 1.01,
+    "mer": 0.912,
+    "gio": 0.946,
+    "ven": 0.984,
+    "sab": 1.044,
+    "dom": 1.085
    },
-   "trend_grezzo": 0.817,
-   "fattore_trend": 0.908,
+   "trend_grezzo": 0.81,
+   "fattore_trend": 0.905,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Piazza_di_Spagna",
-     "totale_periodo": 34837,
+     "totale_periodo": 34775,
      "url": "https://it.wikipedia.org/wiki/Piazza_di_Spagna"
     },
     "en.wikipedia": {
      "titolo": "Piazza_di_Spagna",
-     "totale_periodo": 24695,
+     "totale_periodo": 24657,
      "url": "https://en.wikipedia.org/wiki/Piazza_di_Spagna"
     }
    }
   },
   "galleria_borghese": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 313.8,
-   "media_ultimi_7": 175.3,
-   "media_ultimi_30": 221.0,
-   "indice_7_giorni": 0.559,
-   "indice_30_giorni": 0.704,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 313.5,
+   "media_ultimi_7": 175.7,
+   "media_ultimi_30": 218.8,
+   "indice_7_giorni": 0.561,
+   "indice_30_giorni": 0.698,
    "profilo_giorno_settimana": {
-    "lun": 0.925,
-    "mar": 0.986,
-    "mer": 1.054,
-    "gio": 0.98,
-    "ven": 0.965,
-    "sab": 1.008,
-    "dom": 1.081
+    "lun": 0.926,
+    "mar": 0.987,
+    "mer": 1.058,
+    "gio": 0.973,
+    "ven": 0.966,
+    "sab": 1.009,
+    "dom": 1.082
    },
-   "trend_grezzo": 0.661,
+   "trend_grezzo": 0.657,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Galleria_Borghese",
-     "totale_periodo": 33408,
+     "totale_periodo": 33375,
      "url": "https://it.wikipedia.org/wiki/Galleria_Borghese"
     },
     "en.wikipedia": {
      "titolo": "Galleria_Borghese",
-     "totale_periodo": 81115,
+     "totale_periodo": 81035,
      "url": "https://en.wikipedia.org/wiki/Galleria_Borghese"
     }
    }
   },
   "castel_santangelo": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 953.0,
-   "media_ultimi_7": 551.1,
-   "media_ultimi_30": 598.4,
-   "indice_7_giorni": 0.578,
-   "indice_30_giorni": 0.628,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 952.4,
+   "media_ultimi_7": 563.4,
+   "media_ultimi_30": 595.3,
+   "indice_7_giorni": 0.592,
+   "indice_30_giorni": 0.625,
    "profilo_giorno_settimana": {
     "lun": 0.977,
-    "mar": 0.969,
-    "mer": 0.92,
-    "gio": 0.958,
+    "mar": 0.97,
+    "mer": 0.923,
+    "gio": 0.951,
     "ven": 0.99,
     "sab": 1.075,
-    "dom": 1.113
+    "dom": 1.114
    },
-   "trend_grezzo": 0.613,
+   "trend_grezzo": 0.615,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Castel_Sant'Angelo",
-     "totale_periodo": 105592,
+     "totale_periodo": 105469,
      "url": "https://it.wikipedia.org/wiki/Castel_Sant%27Angelo"
     },
     "en.wikipedia": {
      "titolo": "Castel_Sant'Angelo",
-     "totale_periodo": 242247,
+     "totale_periodo": 242141,
      "url": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
     }
    }
   },
   "trastevere": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
    "media_giornaliera_anno": 193.0,
-   "media_ultimi_7": 145.9,
-   "media_ultimi_30": 150.5,
-   "indice_7_giorni": 0.756,
-   "indice_30_giorni": 0.78,
+   "media_ultimi_7": 144.9,
+   "media_ultimi_30": 149.0,
+   "indice_7_giorni": 0.751,
+   "indice_30_giorni": 0.772,
    "profilo_giorno_settimana": {
     "lun": 1.025,
     "mar": 0.986,
-    "mer": 0.957,
-    "gio": 0.971,
+    "mer": 0.96,
+    "gio": 0.966,
     "ven": 0.957,
-    "sab": 0.993,
-    "dom": 1.111
+    "sab": 0.994,
+    "dom": 1.112
    },
-   "trend_grezzo": 0.773,
-   "fattore_trend": 0.886,
+   "trend_grezzo": 0.766,
+   "fattore_trend": 0.883,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Trastevere",
-     "totale_periodo": 29975,
+     "totale_periodo": 29957,
      "url": "https://it.wikipedia.org/wiki/Trastevere"
     },
     "en.wikipedia": {
      "titolo": "Trastevere",
-     "totale_periodo": 40483,
+     "totale_periodo": 40471,
      "url": "https://en.wikipedia.org/wiki/Trastevere"
     }
    }
   },
   "campo_de_fiori": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
    "media_giornaliera_anno": 152.8,
-   "media_ultimi_7": 92.1,
-   "media_ultimi_30": 108.7,
-   "indice_7_giorni": 0.603,
-   "indice_30_giorni": 0.711,
+   "media_ultimi_7": 92.3,
+   "media_ultimi_30": 107.4,
+   "indice_7_giorni": 0.604,
+   "indice_30_giorni": 0.703,
    "profilo_giorno_settimana": {
     "lun": 1.01,
     "mar": 1.017,
-    "mer": 0.961,
-    "gio": 0.972,
+    "mer": 0.964,
+    "gio": 0.966,
     "ven": 0.965,
     "sab": 0.993,
-    "dom": 1.083
+    "dom": 1.084
    },
-   "trend_grezzo": 0.679,
+   "trend_grezzo": 0.673,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Campo_de'_Fiori",
-     "totale_periodo": 21970,
+     "totale_periodo": 21939,
      "url": "https://it.wikipedia.org/wiki/Campo_de%27_Fiori"
     },
     "en.wikipedia": {
      "titolo": "Campo_de'_Fiori",
-     "totale_periodo": 33816,
+     "totale_periodo": 33822,
      "url": "https://en.wikipedia.org/wiki/Campo_de%27_Fiori"
     }
    }
   },
   "bocca_della_verita": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 296.2,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 296,
    "media_ultimi_7": 165.3,
-   "media_ultimi_30": 200.2,
+   "media_ultimi_30": 197.7,
    "indice_7_giorni": 0.558,
-   "indice_30_giorni": 0.676,
+   "indice_30_giorni": 0.668,
    "profilo_giorno_settimana": {
-    "lun": 0.998,
-    "mar": 0.979,
-    "mer": 0.951,
-    "gio": 0.913,
+    "lun": 0.999,
+    "mar": 0.98,
+    "mer": 0.956,
+    "gio": 0.906,
     "ven": 0.954,
-    "sab": 1.054,
-    "dom": 1.152
+    "sab": 1.055,
+    "dom": 1.153
    },
-   "trend_grezzo": 0.641,
+   "trend_grezzo": 0.635,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Bocca_della_Verità",
-     "totale_periodo": 31964,
+     "totale_periodo": 31925,
      "url": "https://it.wikipedia.org/wiki/Bocca_della_Verit%C3%A0"
     },
     "en.wikipedia": {
      "titolo": "Bocca_della_Verità",
-     "totale_periodo": 76154,
+     "totale_periodo": 76115,
      "url": "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0"
     }
    }
   },
   "terme_di_caracalla": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 359.4,
-   "media_ultimi_7": 250.9,
-   "media_ultimi_30": 242.1,
-   "indice_7_giorni": 0.698,
-   "indice_30_giorni": 0.674,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 359.3,
+   "media_ultimi_7": 255.9,
+   "media_ultimi_30": 242.7,
+   "indice_7_giorni": 0.712,
+   "indice_30_giorni": 0.675,
    "profilo_giorno_settimana": {
     "lun": 0.984,
     "mar": 0.986,
-    "mer": 0.971,
-    "gio": 0.976,
+    "mer": 0.975,
+    "gio": 0.971,
     "ven": 1.017,
     "sab": 0.976,
-    "dom": 1.091
+    "dom": 1.092
    },
-   "trend_grezzo": 0.681,
+   "trend_grezzo": 0.686,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Terme_di_Caracalla",
-     "totale_periodo": 30278,
+     "totale_periodo": 30261,
      "url": "https://it.wikipedia.org/wiki/Terme_di_Caracalla"
     },
     "en.wikipedia": {
      "titolo": "Baths_of_Caracalla",
-     "totale_periodo": 100906,
+     "totale_periodo": 100901,
      "url": "https://en.wikipedia.org/wiki/Baths_of_Caracalla"
     }
    }
   },
   "musei_capitolini": {
    "giorni": 365,
-   "dal": "2025-12-17",
-   "al": "2026-12-16",
-   "media_giornaliera_anno": 251.2,
-   "media_ultimi_7": 157.9,
-   "media_ultimi_30": 182.7,
-   "indice_7_giorni": 0.628,
-   "indice_30_giorni": 0.727,
+   "dal": "2025-12-18",
+   "al": "2026-12-17",
+   "media_giornaliera_anno": 251.1,
+   "media_ultimi_7": 160.7,
+   "media_ultimi_30": 181.6,
+   "indice_7_giorni": 0.64,
+   "indice_30_giorni": 0.723,
    "profilo_giorno_settimana": {
-    "lun": 1.056,
+    "lun": 1.057,
     "mar": 0.988,
-    "mer": 0.981,
-    "gio": 0.961,
-    "ven": 0.94,
-    "sab": 0.968,
-    "dom": 1.106
+    "mer": 0.984,
+    "gio": 0.956,
+    "ven": 0.941,
+    "sab": 0.969,
+    "dom": 1.107
    },
    "trend_grezzo": 0.698,
    "fattore_trend": 0.85,
    "articoli": {
     "it.wikipedia": {
      "titolo": "Musei_Capitolini",
-     "totale_periodo": 26899,
+     "totale_periodo": 26862,
      "url": "https://it.wikipedia.org/wiki/Musei_Capitolini"
     },
     "en.wikipedia": {
      "titolo": "Capitoline_Museums",
-     "totale_periodo": 64792,
+     "totale_periodo": 64778,
      "url": "https://en.wikipedia.org/wiki/Capitoline_Museums"
     }
    }
